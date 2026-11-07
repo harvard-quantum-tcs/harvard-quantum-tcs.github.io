@@ -177,7 +177,7 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
         <tr>
         <td>Nov. 3, 2026</td>
         <td>2:00 PM</td>
-        <td>TBD</td>
+        <td>Goel 132</td>
         <td>
             <a href="https://angusjlowe.github.io/" target="_blank">Angus Lowe</a>
             <span class="speaker-affiliation">MIT</span>
