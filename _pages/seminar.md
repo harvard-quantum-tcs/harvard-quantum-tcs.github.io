@@ -174,7 +174,7 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
         <td>TBA</td>
         </tr> -->
         
-        <!-- <tr>
+        <tr>
         <td>Nov. 3, 2026</td>
         <td>2:00 PM</td>
         <td>TBD</td>
@@ -182,8 +182,8 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
             <a href="https://angusjlowe.github.io/" target="_blank">Angus Lowe</a>
             <span class="speaker-affiliation">MIT</span>
         </td>
-        <td>TBA</td>
-        </tr> -->
+        <td>The power of time reversal in Hamiltonian property testing</td>
+        </tr>
         
         <tr>
         <td>Oct. 27, 2026</td>
