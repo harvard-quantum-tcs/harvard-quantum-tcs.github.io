@@ -169,7 +169,7 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
         <td>TBD</td>
         <td>
             <a href="https://www.chaithanyarss.com/" target="_blank">Chaitanya Rayudu</a>
-            <span class="speaker-affiliation">University of New Mexico</span>
+            <span class="speaker-affiliation">University of Cambridge</span>
         </td>
         <td>TBA</td>
         </tr>
