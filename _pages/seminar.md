@@ -163,7 +163,7 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
     </thead>
     <tbody>
         
-        <!-- <tr>
+        <tr>
         <td>Nov. 17, 2026</td>
         <td>2:00 PM</td>
         <td>TBD</td>
@@ -172,7 +172,18 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
             <span class="speaker-affiliation">University of New Mexico</span>
         </td>
         <td>TBA</td>
-        </tr> -->
+        </tr>
+        
+        <tr>
+        <td>Nov. 10, 2026</td>
+        <td>2:00 PM</td>
+        <td>Goel 132</td>
+        <td>
+            <a href="https://hmzhao.me/" target="_blank">Haimeng Zhao</a>
+            <span class="speaker-affiliation">Caltech</span>
+        </td>
+        <td>Exponential quantum advantage in processing massive classical data</td>
+        </tr>
         
         <tr>
         <td>Nov. 3, 2026</td>
