@@ -144,7 +144,7 @@ nav_order: 3
 
 
 
-We host a weekly seminar on theoretical aspects of quantum science, bringing together researchers interested in quantum information, quantum computation, quantum complexity theory, and mathematical physics. If you would like to attend the seminar or give a talk, please feel free to contact one of our faculty members.
+We host a weekly seminar on theoretical aspects of quantum science, bringing together researchers interested in quantum information, quantum computation, quantum complexity theory, and mathematical physics. If you would like to attend the seminar or give a talk, please feel free to contact one of our <a href="https://harvard-quantum-tcs.github.io/people/">faculty members</a> or our seminar organizer, <a href="https://harris-junseo-lee.github.io/">Junseo Lee</a>.
 
 
 <details open class="semester-block">
@@ -164,14 +164,33 @@ We host a weekly seminar on theoretical aspects of quantum science, bringing tog
     <tbody>
         
         <tr>
+        <td>Dec. 1, 2026</td>
+        <td>2:00 PM</td>
+        <td>Goel 132</td>
+        <td>
+            <a href="https://smajidy.github.io/" target="_blank">Shayan Majidy</a>
+            <span class="speaker-affiliation">QuEra and Harvard</span>
+        </td>
+        <td>Achieving the limits of automorphism gates</td>
+        </tr>
+        
+        <tr>
+        <td>Nov. 23, 2026</td>
+        <td>2:00 PM</td>
+        <td>Goel 132</td>
+        <td> - </td>
+        <td>Open discussion</td>
+        </tr>
+        
+        <tr>
         <td>Nov. 17, 2026</td>
         <td>2:00 PM</td>
-        <td>TBD</td>
+        <td>Goel 132</td>
         <td>
             <a href="https://www.chaithanyarss.com/" target="_blank">Chaitanya Rayudu</a>
             <span class="speaker-affiliation">University of Cambridge</span>
         </td>
-        <td>TBA</td>
+        <td>Spectral gap of Lee-Yang Hamiltonians</td>
         </tr>
         
         <tr>
