@@ -144,7 +144,7 @@ nav_order: 3
 
 
 
-We host a weekly seminar on theoretical aspects of quantum science, bringing together researchers interested in quantum information, quantum computation, quantum complexity theory, and mathematical physics. If you would like to attend the seminar or give a talk, please feel free to contact one of our <a href="https://harvard-quantum-tcs.github.io/people/">faculty members</a> or our seminar organizer, <a href="https://harris-junseo-lee.github.io/">Junseo Lee</a>.
+We host a weekly seminar on theoretical aspects of quantum science, bringing together researchers interested in quantum information, quantum computation, quantum complexity theory, and mathematical physics. If you would like to attend the seminar or give a talk, please feel free to contact one of our <a href="https://harvard-quantum-tcs.github.io/people/">faculty members</a>.
 
 
 <details open class="semester-block">
